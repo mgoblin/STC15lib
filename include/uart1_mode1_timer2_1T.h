@@ -124,7 +124,7 @@ do {                                        \
     AUXR &= 0xC2;                           \
                                             \
     /* Select Timer2 as UART1 baud rate generator. AUXR.S1ST2 = 1; */ \
-    bit_set(AUXR, SBIT0);                   \
+    bit_set(AUXR, S1ST2);                   \
     /* The clock source of Timer 2 is SYSclk. AUXR.T2x12 = 1 */       \
     bit_set(AUXR, SBIT2);                   \
                                             \
