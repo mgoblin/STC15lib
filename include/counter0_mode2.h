@@ -18,6 +18,7 @@
  */
 
 #include <interrupt.h>
+#include <assert.h>
 
 #include <counter0_reg_bits.h>
 

@@ -226,10 +226,12 @@ $(function() {
 <b>Value:</b><div class="fragment"><div class="line"><span class="keywordflow">do</span> {                                            \</div>
 <div class="line">    enable_mcu_interrupts();                    \</div>
 <div class="line">    enable_timer0_interrupt();                  \</div>
-<div class="line">    bit_clr(TMOD, TIMER0_MODE_INIT_BIT_MASK);   \</div>
-<div class="line">    bit_set(TMOD, TIMER0_MODE3);                \</div>
+<div class="line">    bit_clr(TMOD, <a class="code hl_define" href="group__timer__common.html#gaaf01a7c9396b3ee54f5bf182feb947a7">TIMER0_MODE_INIT_BIT_MASK</a>);   \</div>
+<div class="line">    bit_set(TMOD, <a class="code hl_define" href="group__timer__common.html#gacc62c9b6ede00b65ceb3f5d0152139f3">TIMER0_MODE3</a>);                \</div>
 <div class="line">    bit_clr(AUXR, SBIT7);                       \</div>
 <div class="line">} <span class="keywordflow">while</span>(0)</div>
+<div class="ttc" id="agroup__timer__common_html_gaaf01a7c9396b3ee54f5bf182feb947a7"><div class="ttname"><a href="group__timer__common.html#gaaf01a7c9396b3ee54f5bf182feb947a7">TIMER0_MODE_INIT_BIT_MASK</a></div><div class="ttdeci">#define TIMER0_MODE_INIT_BIT_MASK</div><div class="ttdoc">Timer0 init mode bit mask.</div><div class="ttdef"><b>Definition</b> timer_structs.h:22</div></div>
+<div class="ttc" id="agroup__timer__common_html_gacc62c9b6ede00b65ceb3f5d0152139f3"><div class="ttname"><a href="group__timer__common.html#gacc62c9b6ede00b65ceb3f5d0152139f3">TIMER0_MODE3</a></div><div class="ttdeci">#define TIMER0_MODE3</div><div class="ttdoc">Timer0 Mode3 init value.</div><div class="ttdef"><b>Definition</b> timer_structs.h:50</div></div>
 </div><!-- fragment -->
 <p>Initialize mode3 12T for timer0. </p>
 
