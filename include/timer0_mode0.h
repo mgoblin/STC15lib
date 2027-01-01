@@ -54,7 +54,8 @@
 do {                                            \
     enable_mcu_interrupts();                    \
     enable_timer0_interrupt();                  \
-    TMOD &= 0xf0;                               \
+    bit_clr(TMOD, TIMER0_MODE_INIT_BIT_MASK);   \
+    bit_set(TMOD, TIMER0_MODE0);                \
     bit_clr(AUXR, SBIT7);                       \
 } while(0)
 
