@@ -254,8 +254,8 @@ $(function() {
 <b>Value:</b><div class="fragment"><div class="line"><span class="keywordflow">do</span> {                                            \</div>
 <div class="line">    enable_mcu_interrupts();                    \</div>
 <div class="line">    enable_timer0_interrupt();                  \</div>
-<div class="line">    TMOD &amp;= 0xf0;                               \</div>
-<div class="line">    TMOD |= 0x02;                               \</div>
+<div class="line">    bit_clr(TMOD, <a class="code hl_define" href="group__timer__common.html#gaaf01a7c9396b3ee54f5bf182feb947a7">TIMER0_MODE_INIT_BIT_MASK</a>);   \</div>
+<div class="line">    bit_set(TMOD, <a class="code hl_define" href="group__timer__common.html#gabb2b8ab3ca3ae9318aa49c3ebe9bf569">TIMER0_MODE2</a>);                \</div>
 <div class="line">    bit_set(AUXR, SBIT7);                       \</div>
 <div class="line">} <span class="keywordflow">while</span>(0)</div>
 </div><!-- fragment -->
