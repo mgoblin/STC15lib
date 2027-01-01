@@ -70,11 +70,26 @@ $(function() {
 
 <div class="header">
   <div class="summary">
+<a href="#define-members">Macros</a> &#124;
 <a href="#enum-members">Enumerations</a>  </div>
   <div class="headertitle"><div class="title">UART1 commons</div></div>
 </div><!--header-->
 <div class="contents">
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:ga92e79db3fd125f3b50005e8dd4fed8f6" id="r_ga92e79db3fd125f3b50005e8dd4fed8f6"><td class="memItemLeft" align="right" valign="top"><a id="ga92e79db3fd125f3b50005e8dd4fed8f6" name="ga92e79db3fd125f3b50005e8dd4fed8f6"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>S1ST2_BIT</b>&#160;&#160;&#160;0</td></tr>
+<tr class="memdesc:ga92e79db3fd125f3b50005e8dd4fed8f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">AUXR register bit-0 position. <br /></td></tr>
+<tr class="separator:ga92e79db3fd125f3b50005e8dd4fed8f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaeddf649bfbf17d86fcbaf35691813221" id="r_gaeddf649bfbf17d86fcbaf35691813221"><td class="memItemLeft" align="right" valign="top"><a id="gaeddf649bfbf17d86fcbaf35691813221" name="gaeddf649bfbf17d86fcbaf35691813221"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>S1ST2_BIT_MASK</b>&#160;&#160;&#160;(1 &lt;&lt; <a class="el" href="group__uart1__shared.html#ga92e79db3fd125f3b50005e8dd4fed8f6">S1ST2_BIT</a>)</td></tr>
+<tr class="memdesc:gaeddf649bfbf17d86fcbaf35691813221"><td class="mdescLeft">&#160;</td><td class="mdescRight">AUXR register bit-0 bitmask. <br /></td></tr>
+<tr class="separator:gaeddf649bfbf17d86fcbaf35691813221"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga71b5316826ad551f3669f38fc35ce61f" id="r_ga71b5316826ad551f3669f38fc35ce61f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__uart1__shared.html#ga71b5316826ad551f3669f38fc35ce61f">S1ST2</a>&#160;&#160;&#160;<a class="el" href="group__uart1__shared.html#gaeddf649bfbf17d86fcbaf35691813221">S1ST2_BIT_MASK</a></td></tr>
+<tr class="memdesc:ga71b5316826ad551f3669f38fc35ce61f"><td class="mdescLeft">&#160;</td><td class="mdescRight">AUXR register S1ST2.  <br /></td></tr>
+<tr class="separator:ga71b5316826ad551f3669f38fc35ce61f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
 <tr class="memitem:gaed599bf26e2baa98c2d108a072d02337" id="r_gaed599bf26e2baa98c2d108a072d02337"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__uart1__shared.html#gaed599bf26e2baa98c2d108a072d02337">uart1_pins_t</a> { <a class="el" href="group__uart1__shared.html#ggaed599bf26e2baa98c2d108a072d02337abb894b0d9862cbfcd47c453dba0b9c47">RxD_P30_TxD_P31</a> = 0x00
@@ -88,6 +103,24 @@ Enumerations</h2></td></tr>
 <p>UART1 routines used in all UART1 modes.</p>
 <p>This header file included in all UART1 mode headers and do not need to be included explicitly.</p>
 <dl class="section author"><dt>Author</dt><dd>Michael Golovanov </dd></dl>
+<h2 class="groupheader">Macro Definition Documentation</h2>
+<a id="ga71b5316826ad551f3669f38fc35ce61f" name="ga71b5316826ad551f3669f38fc35ce61f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga71b5316826ad551f3669f38fc35ce61f">&#9670;&#160;</a></span>S1ST2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define S1ST2&#160;&#160;&#160;<a class="el" href="group__uart1__shared.html#gaeddf649bfbf17d86fcbaf35691813221">S1ST2_BIT_MASK</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>AUXR register S1ST2. </p>
+<p>The control bit that UART1 select Timer 2 as its baud-rate generator. 0 : Select Timer 1 as the baud-rate generator of UART1 1 : Select Timer 2 as the baud-rate generator of UART1. Timer 1 is released to use in other functions. </p>
+
+</div>
+</div>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
 <a id="gaed599bf26e2baa98c2d108a072d02337" name="gaed599bf26e2baa98c2d108a072d02337"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaed599bf26e2baa98c2d108a072d02337">&#9670;&#160;</a></span>uart1_pins_t</h2>

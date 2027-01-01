@@ -30,4 +30,29 @@ typedef enum
 
 } uart1_pins_t;
 
+/**
+ * @brief AUXR register bit-0 position
+ *
+ * @ingroup uart1_shared
+ */
+#define S1ST2_BIT 0
+
+/**
+ * @brief AUXR register bit-0 bitmask
+ *
+ * @ingroup uart1_shared
+ */
+#define S1ST2_BIT_MASK (1 << S1ST2_BIT)
+
+/**
+ * @brief AUXR register S1ST2
+ *
+ * The control bit that UART1 select Timer 2 as its baud-rate generator.
+ *  0 : Select Timer 1 as the baud-rate generator of UART1
+ *  1 : Select Timer 2 as the baud-rate generator of UART1. Timer 1 is released to use in other functions.
+ *
+ * @ingroup uart1_shared
+ */
+#define S1ST2 S1ST2_BIT_MASK
+
 #endif
