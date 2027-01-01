@@ -12,7 +12,7 @@
  * 
  * Counter increments on T0 pin change state.
  * 
- * Counter0 Mode2 is 8-bit autoreloadable counter.
+ * Counter0 Mode2 is 8-bit auto reloadable counter.
  * 
  * @author Michael Golovanov
  */
@@ -37,7 +37,7 @@
 #define INT0 P32
 
 /** @name init
- *  Counter initializaion functions 
+ *  Counter initialization functions
  */
 ///@{
 
