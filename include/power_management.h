@@ -20,7 +20,29 @@
  */
 #define WIRC_H_ADDRESS 0xf8
 
+/**
+ * @brief PCON register IDL bit position
+ *
+ * @ingroup power_management
+ */
+#define PCON_IDL_BIT_POS 0
 
+/**
+ * @brief PCON register IDL bit mask
+ *
+ * @ingroup power_management
+ */
+#define PCON_IDL_BIT_MASK (1 << PCON_IDL_BIT_POS)
+
+/**
+ * @brief PCON register IDL bit.
+ *
+ * @details
+ * Idle mode select bit.
+ *
+ * @ingroup power_management
+ */
+#define PCON_IDL PCON_IDL_BIT_MASK
 
 /**
  * @brief Wakeup timer internal clock frequency value low byte address
@@ -54,7 +76,7 @@
  * 
  * @ingroup power_management
  */
-#define idle() (bit_set(PCON, SBIT0))
+#define idle() (bit_set(PCON, PCON_IDL))
 
 /**
  * @brief Set MCU power down mode

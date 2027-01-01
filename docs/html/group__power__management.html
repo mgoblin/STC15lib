@@ -81,6 +81,17 @@ Macros</h2></td></tr>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>WIRC_H_ADDRESS</b>&#160;&#160;&#160;0xf8</td></tr>
 <tr class="memdesc:gacae7914e25fb794eb0d55b0162f8f8f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wakeup timer internal clock frequency value high byte address. <br /></td></tr>
 <tr class="separator:gacae7914e25fb794eb0d55b0162f8f8f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga0d8f6f61e3dbf40c1915a2f562fd654d" id="r_ga0d8f6f61e3dbf40c1915a2f562fd654d"><td class="memItemLeft" align="right" valign="top"><a id="ga0d8f6f61e3dbf40c1915a2f562fd654d" name="ga0d8f6f61e3dbf40c1915a2f562fd654d"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>PCON_IDL_BIT_POS</b>&#160;&#160;&#160;0</td></tr>
+<tr class="memdesc:ga0d8f6f61e3dbf40c1915a2f562fd654d"><td class="mdescLeft">&#160;</td><td class="mdescRight">PCON register IDL bit position. <br /></td></tr>
+<tr class="separator:ga0d8f6f61e3dbf40c1915a2f562fd654d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga08cc1a7cb8576157dbadf096dedd0516" id="r_ga08cc1a7cb8576157dbadf096dedd0516"><td class="memItemLeft" align="right" valign="top"><a id="ga08cc1a7cb8576157dbadf096dedd0516" name="ga08cc1a7cb8576157dbadf096dedd0516"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>PCON_IDL_BIT_MASK</b>&#160;&#160;&#160;(1 &lt;&lt; <a class="el" href="group__power__management.html#ga0d8f6f61e3dbf40c1915a2f562fd654d">PCON_IDL_BIT_POS</a>)</td></tr>
+<tr class="memdesc:ga08cc1a7cb8576157dbadf096dedd0516"><td class="mdescLeft">&#160;</td><td class="mdescRight">PCON register IDL bit mask. <br /></td></tr>
+<tr class="separator:ga08cc1a7cb8576157dbadf096dedd0516"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa86cf4405017e84f2f46bc7b97825772" id="r_gaa86cf4405017e84f2f46bc7b97825772"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__power__management.html#gaa86cf4405017e84f2f46bc7b97825772">PCON_IDL</a>&#160;&#160;&#160;<a class="el" href="group__power__management.html#ga08cc1a7cb8576157dbadf096dedd0516">PCON_IDL_BIT_MASK</a></td></tr>
+<tr class="memdesc:gaa86cf4405017e84f2f46bc7b97825772"><td class="mdescLeft">&#160;</td><td class="mdescRight">PCON register IDL bit.  <br /></td></tr>
+<tr class="separator:gaa86cf4405017e84f2f46bc7b97825772"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga82e21440e9b642907b03b4f1d111ca7b" id="r_ga82e21440e9b642907b03b4f1d111ca7b"><td class="memItemLeft" align="right" valign="top"><a id="ga82e21440e9b642907b03b4f1d111ca7b" name="ga82e21440e9b642907b03b4f1d111ca7b"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>WIRC_L_ADDRESS</b>&#160;&#160;&#160;0xf9</td></tr>
 <tr class="memdesc:ga82e21440e9b642907b03b4f1d111ca7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wakeup timer internal clock frequency value low byte address. <br /></td></tr>
@@ -88,7 +99,7 @@ Macros</h2></td></tr>
 <tr class="memitem:ga108303f1628d9af8ece636b31a581586" id="r_ga108303f1628d9af8ece636b31a581586"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__power__management.html#ga108303f1628d9af8ece636b31a581586">WAKEUP_DEFAULT_FREQ</a>&#160;&#160;&#160;32768U</td></tr>
 <tr class="memdesc:ga108303f1628d9af8ece636b31a581586"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default internal wakeup generator frequency in Hz.  <br /></td></tr>
 <tr class="separator:ga108303f1628d9af8ece636b31a581586"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga89e1b35bd6cbaf15cc0d33631acac076" id="r_ga89e1b35bd6cbaf15cc0d33631acac076"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__power__management.html#ga89e1b35bd6cbaf15cc0d33631acac076">idle</a>()&#160;&#160;&#160;(bit_set(PCON, SBIT0))</td></tr>
+<tr class="memitem:ga89e1b35bd6cbaf15cc0d33631acac076" id="r_ga89e1b35bd6cbaf15cc0d33631acac076"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__power__management.html#ga89e1b35bd6cbaf15cc0d33631acac076">idle</a>()&#160;&#160;&#160;(bit_set(PCON, <a class="el" href="group__power__management.html#gaa86cf4405017e84f2f46bc7b97825772">PCON_IDL</a>))</td></tr>
 <tr class="memdesc:ga89e1b35bd6cbaf15cc0d33631acac076"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set MCU idle mode.  <br /></td></tr>
 <tr class="separator:ga89e1b35bd6cbaf15cc0d33631acac076"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga1e0d38ad57d2078db65a84e857f5e5b6" id="r_ga1e0d38ad57d2078db65a84e857f5e5b6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__power__management.html#ga1e0d38ad57d2078db65a84e857f5e5b6">power_down</a>()</td></tr>
@@ -168,7 +179,7 @@ Macros</h2></td></tr>
           <td class="memname">#define idle</td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
-          <td>&#160;&#160;&#160;(bit_set(PCON, SBIT0))</td>
+          <td>&#160;&#160;&#160;(bit_set(PCON, <a class="el" href="group__power__management.html#gaa86cf4405017e84f2f46bc7b97825772">PCON_IDL</a>))</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -176,6 +187,23 @@ Macros</h2></td></tr>
 <p>Set MCU idle mode. </p>
 <p>Shuts off clock to CPU, but clock to Timers, Interrupts, Serial Ports, and Analog Peripherals are still active. The CPU status is preserved in its entirety: the RAM, Stack Pointer, Program Counter, Program Status Word, Accumulator, and all other registers maintain their data during Idle. The port pins hold the logical states they had at the time Idle was activated. <br  />
  </p>
+
+</div>
+</div>
+<a id="gaa86cf4405017e84f2f46bc7b97825772" name="gaa86cf4405017e84f2f46bc7b97825772"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa86cf4405017e84f2f46bc7b97825772">&#9670;&#160;</a></span>PCON_IDL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PCON_IDL&#160;&#160;&#160;<a class="el" href="group__power__management.html#ga08cc1a7cb8576157dbadf096dedd0516">PCON_IDL_BIT_MASK</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>PCON register IDL bit. </p>
+<p>Idle mode select bit. </p>
 
 </div>
 </div>
@@ -277,8 +305,8 @@ Macros</h2></td></tr>
 <div class="line">    uint16_t timer_ticks = seconds * (wakeup_freq &gt;&gt; 4);            \</div>
 <div class="line">    wakeup_timer_init(timer_ticks);                                 \</div>
 <div class="line">} <span class="keywordflow">while</span>(0)</div>
-<div class="ttc" id="agroup__power__management_html_ga108303f1628d9af8ece636b31a581586"><div class="ttname"><a href="group__power__management.html#ga108303f1628d9af8ece636b31a581586">WAKEUP_DEFAULT_FREQ</a></div><div class="ttdeci">#define WAKEUP_DEFAULT_FREQ</div><div class="ttdoc">Default internal wakeup generator frequency in Hz.</div><div class="ttdef"><b>Definition</b> power_management.h:43</div></div>
-<div class="ttc" id="agroup__power__management_html_ga91ea0552ad4f4846e01e2ae59adce627"><div class="ttname"><a href="group__power__management.html#ga91ea0552ad4f4846e01e2ae59adce627">wakeup_timer_internal_clk_freq</a></div><div class="ttdeci">#define wakeup_timer_internal_clk_freq()</div><div class="ttdoc">Get wakeup timer internal clock frequency.</div><div class="ttdef"><b>Definition</b> power_management.h:146</div></div>
+<div class="ttc" id="agroup__power__management_html_ga108303f1628d9af8ece636b31a581586"><div class="ttname"><a href="group__power__management.html#ga108303f1628d9af8ece636b31a581586">WAKEUP_DEFAULT_FREQ</a></div><div class="ttdeci">#define WAKEUP_DEFAULT_FREQ</div><div class="ttdoc">Default internal wakeup generator frequency in Hz.</div><div class="ttdef"><b>Definition</b> power_management.h:65</div></div>
+<div class="ttc" id="agroup__power__management_html_ga91ea0552ad4f4846e01e2ae59adce627"><div class="ttname"><a href="group__power__management.html#ga91ea0552ad4f4846e01e2ae59adce627">wakeup_timer_internal_clk_freq</a></div><div class="ttdeci">#define wakeup_timer_internal_clk_freq()</div><div class="ttdoc">Get wakeup timer internal clock frequency.</div><div class="ttdef"><b>Definition</b> power_management.h:168</div></div>
 </div><!-- fragment -->
 <p>Initialize wakeup timer with a specified duration in seconds. </p>
 <p>This routine configures the wakeup timer to wake up the MCU after a specified number of seconds. It calculates the appropriate timer ticks based on the internal wakeup clock frequency.</p>
