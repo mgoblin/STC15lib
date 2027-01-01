@@ -35,14 +35,14 @@ typedef enum
  *
  * @ingroup uart1_shared
  */
-#define S1ST2_BIT 0
+#define AUXR_S1ST2_BIT 0
 
 /**
  * @brief AUXR register bit-0 bitmask
  *
  * @ingroup uart1_shared
  */
-#define S1ST2_BIT_MASK (1 << S1ST2_BIT)
+#define AUXR_S1ST2_BIT_MASK (1 << AUXR_S1ST2_BIT)
 
 /**
  * @brief AUXR register S1ST2 bit
@@ -54,6 +54,6 @@ typedef enum
  *
  * @ingroup uart1_shared
  */
-#define S1ST2 S1ST2_BIT_MASK
+#define AUXR_S1ST2 AUXR_S1ST2_BIT_MASK
 
 #endif

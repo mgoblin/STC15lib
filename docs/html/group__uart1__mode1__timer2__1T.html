@@ -193,7 +193,7 @@ Enumerations</h2></td></tr>
 <div class="line">    AUXR &amp;= 0xC2;                           \</div>
 <div class="line">                                            \</div>
 <div class="line">    <span class="comment">/* Select Timer2 as UART1 baud rate generator. AUXR.S1ST2 = 1; */</span> \</div>
-<div class="line">    bit_set(AUXR, <a class="code hl_define" href="group__uart1__shared.html#ga71b5316826ad551f3669f38fc35ce61f">S1ST2</a>);                   \</div>
+<div class="line">    bit_set(AUXR, <a class="code hl_define" href="group__uart1__shared.html#gac3a9b31e7603949d50062cdf29839db4">AUXR_S1ST2</a>);                   \</div>
 <div class="line">    <span class="comment">/* The clock source of Timer 2 is SYSclk. AUXR.T2x12 = 1 */</span>       \</div>
 <div class="line">    bit_set(AUXR, SBIT2);                   \</div>
 <div class="line">                                            \</div>
@@ -204,7 +204,7 @@ Enumerations</h2></td></tr>
 <div class="line">    AUXR1 &amp;= 0x3F;                          \</div>
 <div class="line">    AUXR1 |= pins;                          \</div>
 <div class="line">} <span class="keywordflow">while</span>(0)</div>
-<div class="ttc" id="agroup__uart1__shared_html_ga71b5316826ad551f3669f38fc35ce61f"><div class="ttname"><a href="group__uart1__shared.html#ga71b5316826ad551f3669f38fc35ce61f">S1ST2</a></div><div class="ttdeci">#define S1ST2</div><div class="ttdoc">AUXR register S1ST2 bit.</div><div class="ttdef"><b>Definition</b> uart1_shared.h:57</div></div>
+<div class="ttc" id="agroup__uart1__shared_html_gac3a9b31e7603949d50062cdf29839db4"><div class="ttname"><a href="group__uart1__shared.html#gac3a9b31e7603949d50062cdf29839db4">AUXR_S1ST2</a></div><div class="ttdeci">#define AUXR_S1ST2</div><div class="ttdoc">AUXR register S1ST2 bit.</div><div class="ttdef"><b>Definition</b> uart1_shared.h:57</div></div>
 </div><!-- fragment -->
 <p>Initialize UART1 in Mode 1 with Timer2 1T configuration. </p>
 <p>The clock source of Timer2 is SYSclk. AUXR.T2x12 = 1. AUXR.UART_M0x6 = 0. Timer2 are used as timer. AUXR.T2_C/T = 0. Timer2 is not started. AUXR.T2R = 0.</p>

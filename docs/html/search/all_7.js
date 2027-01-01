@@ -31,5 +31,8 @@ var searchData=
   ['and_20vise_20versa_20conversions_28',['Timer ticks to duration/frequency and vise versa conversions',['../group__timer__to__ms.html',1,'']]],
   ['any_5fedge_29',['ANY_EDGE',['../group__interrupts.html#ggab11255d882506a529e8ed1cc6403f6a4a6de27423b1c9bcebe0730d628a9fcc8d',1,'interrupt.h']]],
   ['architecture_3a_20direct_20sfr_20vs_20hal_20macros_30',['Architecture: Direct SFR vs. HAL Macros',['../index.html#autotoc_md11',1,'']]],
-  ['as_20a_20cmake_20or_20platformio_20project_31',['Import STC15 lib as a CMake or PlatformIO Project',['../md_clion_2README.html#autotoc_md2',1,'']]]
+  ['as_20a_20cmake_20or_20platformio_20project_31',['Import STC15 lib as a CMake or PlatformIO Project',['../md_clion_2README.html#autotoc_md2',1,'']]],
+  ['auxr_5fs1st2_32',['AUXR_S1ST2',['../group__uart1__shared.html#gac3a9b31e7603949d50062cdf29839db4',1,'uart1_shared.h']]],
+  ['auxr_5fs1st2_5fbit_33',['AUXR_S1ST2_BIT',['../group__uart1__shared.html#ga9a4c0237ae7ec0f6d76b676ef1fab6f3',1,'uart1_shared.h']]],
+  ['auxr_5fs1st2_5fbit_5fmask_34',['AUXR_S1ST2_BIT_MASK',['../group__uart1__shared.html#gad9caccb5cbfb69d671348460ccbe1751',1,'uart1_shared.h']]]
 ];

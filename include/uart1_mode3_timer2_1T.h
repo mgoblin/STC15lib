@@ -125,7 +125,7 @@ do {                                                            \
     bit_set(AUXR, SBIT2);                                       \
                                                                 \
     /* Select Timer2 as UART1 baud rate generator. AUXR.S1ST2 = 1; */ \
-    bit_set(AUXR, S1ST2);                                       \
+    bit_set(AUXR, AUXR_S1ST2);                                       \
                                                                 \
     /* Point-to-point mode */                                   \
     bit_clr(CLK_DIV, SBIT4);                                    \

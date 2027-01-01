@@ -152,7 +152,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode0
  */
-#define counter0_mode0_enable_P35_output()   (bit_set(INT_CLKO, T0CLKO))
+#define counter0_mode0_enable_P35_output()   (bit_set(INT_CLKO, INT_CLKO_T0CLKO))
 
 /**
  * @brief disable output to P3.5
@@ -162,7 +162,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode0
  */
-#define counter0_mode0_disable_P35_output()   (bit_clr(INT_CLKO, T0CLKO))
+#define counter0_mode0_disable_P35_output()   (bit_clr(INT_CLKO, INT_CLKO_T0CLKO))
 
 /**
  * @brief get pin P3.5 output state to P3.5
@@ -171,7 +171,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode0
  */
-#define is_counter0_mode0_P35_output_enabled()   (test_if_bit_set(INT_CLKO, T0CLKO))
+#define is_counter0_mode0_P35_output_enabled()   (test_if_bit_set(INT_CLKO, INT_CLKO_T0CLKO))
 
 /**
  * @brief Open counter0 gate.

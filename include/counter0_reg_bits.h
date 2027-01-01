@@ -18,20 +18,20 @@
  *
  * @ingroup counter0_bits
  */
-#define T0CLKO_BIT 0
+#define INT_CLKO_T0CLKO_BIT 0
 /**
  * @brief T0CLKO bit mask
  *
  * @ingroup counter0_bits
  */
-#define T0CLKO_BIT_MASK (1 << T0CLKO_BIT)
+#define INT_CLKO_T0CLKO_BIT_MASK (1 << INT_CLKO_T0CLKO_BIT)
 
 /**
  * @brief Whether is P3.4/T0 configured for Timer 1(T1) programmable clock output T1CLKO or not.
  *
  * @ingroup counter0_bits
  */
-#define T0CLKO T0CLKO_BIT_MASK
+#define INT_CLKO_T0CLKO INT_CLKO_T0CLKO_BIT_MASK
 
 ///@}
 
