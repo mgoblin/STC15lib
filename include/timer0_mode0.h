@@ -10,14 +10,14 @@
  * Timer can work as COUNTER or TIMER. You can not use counter0 
  * and timer0 at the same time. 
  * 
- * Counter increments on external singnal (like pin 1/0 change state). 
+ * Counter increments on external signal (like pin 1/0 change state).
  * 
  * For timer0 in mode0:
  * * Input of timer is system clock.
  * * By default timer input is 12T mode. Timer increments by sysClock/12.
  * * Timer input can be switched to 1T mode. In this mode timer increments by sysClock/1. 
  * 
- * Timer0 in mode0 can be used in sync (main prorgam flow blocked until timer overloaded) 
+ * Timer0 in mode0 can be used in sync (main program flow blocked until timer overloaded)
  * and interrupt (call interrupt handler on timer overloaded) modes.
  * 
  * @author Michael Golovanov
@@ -42,7 +42,7 @@
 
 //============================== Timer0 mode0 declarations begin ==========================
 /** @name init
- *  Timer initializaion functions 
+ *  Timer initialization functions
  */
 ///@{
 /**
@@ -71,7 +71,8 @@ do {                                            \
 do {                                            \
     enable_mcu_interrupts();                    \
     enable_timer0_interrupt();                  \
-    TMOD &= 0xf0;                               \
+    bit_clr(TMOD, TIMER0_MODE_INIT_BIT_MASK);   \
+    bit_set(TMOD, TIMER0_MODE0);                \
     bit_set(AUXR, SBIT7);                       \
 } while(0)
 ///@}
@@ -99,7 +100,7 @@ do {                                            \
 /**
  * @brief Get output to pin P3.5 output flag enabled value
  * 
- * @return bool true if output enabled oterwise false
+ * @return bool true if output enabled otherwise false
  * 
  * @ingroup timer0_mode0
  */
@@ -183,7 +184,7 @@ do {                                                        \
  * void timer0ISR(void) __interrupt(INTERRUPT_TIMER0) 
  * should be defined in user code.
  * 
- * Timer rerun after overloaded and interupt handler called. 
+ * Timer rerun after overloaded and interrupt handler called.
  * 
  * Dont mix call timer0_mode0_start call with 
  * void timer0_mode0_delay call
@@ -212,7 +213,7 @@ do {                                                                            
  * should be defined in user code.
  * Interrupt is raised when TH0 = TL0 = 0xff + 1 (TH0, TL0 overload)
  * 
- * Timer rerun after overloaded and interupt handler called. 
+ * Timer rerun after overloaded and interrupt handler called.
  * 
  * Dont mix call timer0_mode0_direct_start call with 
  * void timer0_mode0_delay call

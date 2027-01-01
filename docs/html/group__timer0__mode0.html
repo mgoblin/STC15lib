@@ -83,7 +83,7 @@ Macros</h2></td></tr>
 <tr class="separator:gaa8ab1e061089e16812409574bbb36d61"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader">init</h2></td></tr>
-<tr><td class="ititle" colspan="2"><p>Timer initializaion functions </p>
+<tr><td class="ititle" colspan="2"><p>Timer initialization functions </p>
 </td></tr>
 <tr class="memitem:ga34caaadba5e538e023c05217fcc8e062" id="r_ga34caaadba5e538e023c05217fcc8e062"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__timer0__mode0.html#ga34caaadba5e538e023c05217fcc8e062">timer0_mode0_12T_init</a>()</td></tr>
 <tr class="memdesc:ga34caaadba5e538e023c05217fcc8e062"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize mode0 12T for timer0.  <br /></td></tr>
@@ -148,13 +148,13 @@ Macros</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <p>Functions and data structures for timer0 mode0.</p>
 <p>This module supports general purpose timer0. Timer can work as COUNTER or TIMER. You can not use counter0 and timer0 at the same time.</p>
-<p>Counter increments on external singnal (like pin 1/0 change state).</p>
+<p>Counter increments on external signal (like pin 1/0 change state).</p>
 <p>For timer0 in mode0:</p><ul>
 <li>Input of timer is system clock.</li>
 <li>By default timer input is 12T mode. Timer increments by sysClock/12.</li>
 <li>Timer input can be switched to 1T mode. In this mode timer increments by sysClock/1.</li>
 </ul>
-<p>Timer0 in mode0 can be used in sync (main prorgam flow blocked until timer overloaded) and interrupt (call interrupt handler on timer overloaded) modes.</p>
+<p>Timer0 in mode0 can be used in sync (main program flow blocked until timer overloaded) and interrupt (call interrupt handler on timer overloaded) modes.</p>
 <dl class="section author"><dt>Author</dt><dd>Michael Golovanov </dd></dl>
 <h2 class="groupheader">Macro Definition Documentation</h2>
 <a id="ga2a99233df8668e561f71da8db499f4b0" name="ga2a99233df8668e561f71da8db499f4b0"></a>
@@ -193,7 +193,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Get output to pin P3.5 output flag enabled value. </p>
-<dl class="section return"><dt>Returns</dt><dd>bool true if output enabled oterwise false </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>bool true if output enabled otherwise false </dd></dl>
 
 </div>
 </div>
@@ -262,7 +262,8 @@ Macros</h2></td></tr>
 <b>Value:</b><div class="fragment"><div class="line"><span class="keywordflow">do</span> {                                            \</div>
 <div class="line">    enable_mcu_interrupts();                    \</div>
 <div class="line">    enable_timer0_interrupt();                  \</div>
-<div class="line">    TMOD &amp;= 0xf0;                               \</div>
+<div class="line">    bit_clr(TMOD, <a class="code hl_define" href="group__timer__common.html#gaaf01a7c9396b3ee54f5bf182feb947a7">TIMER0_MODE_INIT_BIT_MASK</a>);   \</div>
+<div class="line">    bit_set(TMOD, <a class="code hl_define" href="group__timer__common.html#ga46478d6202b697a54bcdfeaa0ddadc56">TIMER0_MODE0</a>);                \</div>
 <div class="line">    bit_set(AUXR, SBIT7);                       \</div>
 <div class="line">} <span class="keywordflow">while</span>(0)</div>
 </div><!-- fragment -->
@@ -407,7 +408,7 @@ Macros</h2></td></tr>
 <p>Run timer0 with direct set of TL0, TH0 registers. </p>
 <p>Before run timer0_mode0_12T_init or timer0_mode0_1T_init should be called.</p>
 <p>After run program flow not blocked and interrupt will raised when timer is overloaded. Interrupt handler void timer0ISR(void) __interrupt(1) or void timer0ISR(void) __interrupt(INTERRUPT_TIMER0) should be defined in user code. Interrupt is raised when TH0 = TL0 = 0xff + 1 (TH0, TL0 overload)</p>
-<p>Timer rerun after overloaded and interupt handler called.</p>
+<p>Timer rerun after overloaded and interrupt handler called.</p>
 <p>Dont mix call timer0_mode0_direct_start call with void timer0_mode0_delay call</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -498,7 +499,7 @@ Macros</h2></td></tr>
 <p>Run timer0. </p>
 <p>Before run timer0_mode0_12T_init or timer0_mode0_1T_init should be called.</p>
 <p>After run program flow not blocked and interrupt will raised when timer is overloaded. Interrupt handler void timer0ISR(void) __interrupt(1) or void timer0ISR(void) __interrupt(INTERRUPT_TIMER0) should be defined in user code.</p>
-<p>Timer rerun after overloaded and interupt handler called.</p>
+<p>Timer rerun after overloaded and interrupt handler called.</p>
 <p>Dont mix call timer0_mode0_start call with void timer0_mode0_delay call</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
