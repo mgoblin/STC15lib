@@ -49,4 +49,28 @@ typedef enum
  */
 #define TIMER0_MODE3 0x03
 
+/**
+ * @brief Timer0 clock output bit position
+ *
+ * @ingroup timer_common
+ */
+#define INT_CLKO_T0CLKO_BIT 0
+
+/**
+ * @brief Timer0 clock output bit mask
+ *
+ * @ingroup timer_common
+ */
+#define INT_CLKO_T0CLKO_BIT_MASK (1 << INT_CLKO_T0CLKO_BIT)
+
+/**
+ * @brief Timer0 clock output.
+ *
+ * @details
+ * Whether is P3.5/T1 configured for Timer 0(T0) programmable clock output T0CLKO or not
+ *
+ * @ingroup timer_common
+ */
+#define INT_CLKO_T0CLKO INT_CLKO_T0CLKO_BIT_MASK
+
 #endif

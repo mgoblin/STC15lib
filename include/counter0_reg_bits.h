@@ -14,7 +14,7 @@
  */
 ///@{
 /**
- * @brief Whether is P3.4/T0 configured for Timer 1(T1) programmable clock output T1CLKO or not.
+ * @brief Whether is P3.4/T0 configured for Counter0 programmable clock output T0CLKO or not.
  *
  * @ingroup counter0_bits
  */
@@ -27,7 +27,7 @@
 #define INT_CLKO_T0CLKO_BIT_MASK (1 << INT_CLKO_T0CLKO_BIT)
 
 /**
- * @brief Whether is P3.4/T0 configured for Timer 1(T1) programmable clock output T1CLKO or not.
+ * @brief Whether is P3.4/T0 configured for Counter0 programmable clock output T0CLKO or not.
  *
  * @ingroup counter0_bits
  */

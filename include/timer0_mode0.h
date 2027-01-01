@@ -88,14 +88,14 @@ do {                                            \
  * 
  * @ingroup timer0_mode0
  */
-#define timer0_mode0_enable_P35_output() (bit_set(INT_CLKO, SBIT0))
+#define timer0_mode0_enable_P35_output() (bit_set(INT_CLKO, INT_CLKO_T0CLKO))
 
 /**
  * @brief Disable P35 meander output
  * 
  * @ingroup timer0_mode0
  */
-#define timer0_mode0_disable_P35_output() (bit_clr(INT_CLKO, SBIT0))
+#define timer0_mode0_disable_P35_output() (bit_clr(INT_CLKO, INT_CLKO_T0CLKO))
 
 /**
  * @brief Get output to pin P3.5 output flag enabled value
@@ -104,7 +104,7 @@ do {                                            \
  * 
  * @ingroup timer0_mode0
  */
-#define is_timer0_mode0_P35_output_enabled() (test_if_bit_set(INT_CLKO, SBIT0))
+#define is_timer0_mode0_P35_output_enabled() (test_if_bit_set(INT_CLKO, INT_CLKO_T0CLKO))
 
 /** 
  * @brief Close timer starting gate.
