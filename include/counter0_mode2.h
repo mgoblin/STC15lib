@@ -17,9 +17,6 @@
  * @author Michael Golovanov
  */
 
-#include <stdint.h>
-#include <assert.h>
-
 #include <interrupt.h>
 
 #include <counter0_reg_bits.h>

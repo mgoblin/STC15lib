@@ -1,13 +1,9 @@
 <map id="include/counter0_mode2.h" name="include/counter0_mode2.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="94,5,289,31"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,76,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,33,79,75,77,70,166,28"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="101,79,175,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,33,157,69,153,66,180,29"/>
-<area shape="rect" id="Node000004" href="$interrupt_8h.html" title=" " alt="" coords="199,79,290,104"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="202,29,230,66,226,69,198,33"/>
-<area shape="rect" id="Node000006" href="$counter0__reg__bits_8h.html" title=" " alt="" coords="315,79,465,104"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="224,28,345,71,344,76,222,33"/>
-<area shape="rect" id="Node000005" href="$bits_8h_source.html" title=" " alt="" coords="215,152,274,177"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="247,104,247,138,242,138,242,104"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="25,5,220,31"/>
+<area shape="rect" id="Node000002" href="$interrupt_8h.html" title=" " alt="" coords="5,79,96,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,33,74,71,70,67,109,29"/>
+<area shape="rect" id="Node000004" href="$counter0__reg__bits_8h.html" title=" " alt="" coords="121,79,271,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="137,29,176,67,172,71,133,33"/>
+<area shape="rect" id="Node000003" href="$bits_8h_source.html" title=" " alt="" coords="21,152,80,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="53,104,53,138,48,138,48,104"/>
 </map>
