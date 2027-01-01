@@ -213,9 +213,11 @@
 * Rework bits module.
 * GitHub CI/CD: add build summary and examples to release
 
-Next releases todo
+0.19.0
+* TODO Remove SBIT0 definition. SBIT0 usages are replaced by bit definitions
 
-* TODO bits module remove SBIT definitions.
+
+Next releases todo
 * TODO All modules define bit positions, mask and bits
 * TODO Use static_assert 
 * TODO UART1 support frame error

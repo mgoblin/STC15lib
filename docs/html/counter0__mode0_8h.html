@@ -78,23 +78,20 @@ $(function() {
   <div class="headertitle"><div class="title">counter0_mode0.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;stdint.h&gt;</code><br />
-<code>#include &lt;stdbool.h&gt;</code><br />
-<code>#include &lt;<a class="el" href="interrupt_8h_source.html">interrupt.h</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="interrupt_8h_source.html">interrupt.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="counter0__reg__bits_8h_source.html">counter0_reg_bits.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for counter0_mode0.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="counter0__mode0_8h__incl.png" border="0" usemap="#ainclude_2counter0__mode0_8h" alt=""/></div>
 <map name="ainclude_2counter0__mode0_8h" id="ainclude_2counter0__mode0_8h">
-<area shape="rect" title=" " alt="" coords="45,5,239,31"/>
-<area shape="rect" title=" " alt="" coords="5,79,76,104"/>
-<area shape="poly" title=" " alt="" coords="127,33,70,73,67,68,124,28"/>
-<area shape="rect" title=" " alt="" coords="101,79,183,104"/>
-<area shape="poly" title=" " alt="" coords="145,31,145,65,139,65,139,31"/>
-<area shape="rect" href="interrupt_8h.html" title=" " alt="" coords="207,79,298,104"/>
-<area shape="poly" title=" " alt="" coords="161,28,224,69,221,73,158,33"/>
-<area shape="rect" href="bits_8h_source.html" title=" " alt="" coords="223,152,282,177"/>
-<area shape="poly" title=" " alt="" coords="255,104,255,138,250,138,250,104"/>
+<area shape="rect" title=" " alt="" coords="25,5,220,31"/>
+<area shape="rect" href="interrupt_8h.html" title=" " alt="" coords="5,79,96,104"/>
+<area shape="poly" title=" " alt="" coords="113,33,74,71,70,67,109,29"/>
+<area shape="rect" href="counter0__reg__bits_8h.html" title=" " alt="" coords="121,79,271,104"/>
+<area shape="poly" title=" " alt="" coords="137,29,176,67,172,71,133,33"/>
+<area shape="rect" href="bits_8h_source.html" title=" " alt="" coords="21,152,80,177"/>
+<area shape="poly" title=" " alt="" coords="53,104,53,138,48,138,48,104"/>
 </map>
 </div>
 </div>
@@ -111,7 +108,7 @@ Macros</h2></td></tr>
 <tr class="memdesc:ga7521122e23c8d5c83b2a033b2505c86c"><td class="mdescLeft">&#160;</td><td class="mdescRight">INT0 pin definition. <br /></td></tr>
 <tr class="separator:ga7521122e23c8d5c83b2a033b2505c86c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr><td colspan="2"><div class="groupHeader">init</div></td></tr>
-<tr><td colspan="2"><div class="groupText"><p>Counter initializaion functions </p>
+<tr><td colspan="2"><div class="groupText"><p>Counter initialization functions </p>
 </div></td></tr>
 <tr class="memitem:ga91c9a1b9a89def2cb319b1eca4177de5" id="r_ga91c9a1b9a89def2cb319b1eca4177de5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#ga91c9a1b9a89def2cb319b1eca4177de5">counter0_mode0_init</a>()</td></tr>
 <tr class="memdesc:ga91c9a1b9a89def2cb319b1eca4177de5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize mode0 for counter0.  <br /></td></tr>
@@ -140,13 +137,13 @@ Macros</h2></td></tr>
 <tr><td colspan="2"><div class="groupHeader">config</div></td></tr>
 <tr><td colspan="2"><div class="groupText"><p>Counter0 pin output and gate config functions </p>
 </div></td></tr>
-<tr class="memitem:gae405fc1390dc5469617d2f862d77a33e" id="r_gae405fc1390dc5469617d2f862d77a33e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#gae405fc1390dc5469617d2f862d77a33e">counter0_mode0_enable_P35_output</a>()&#160;&#160;&#160;(bit_set(INT_CLKO, SBIT0))</td></tr>
+<tr class="memitem:gae405fc1390dc5469617d2f862d77a33e" id="r_gae405fc1390dc5469617d2f862d77a33e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#gae405fc1390dc5469617d2f862d77a33e">counter0_mode0_enable_P35_output</a>()&#160;&#160;&#160;(bit_set(INT_CLKO, <a class="el" href="group__counter0__bits.html#ga4991ac4ed03000c05dfc816de6fe6e23">T0CLKO</a>))</td></tr>
 <tr class="memdesc:gae405fc1390dc5469617d2f862d77a33e"><td class="mdescLeft">&#160;</td><td class="mdescRight">enable output to P3.5  <br /></td></tr>
 <tr class="separator:gae405fc1390dc5469617d2f862d77a33e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga28e73dbb30c38e09d4611427813e6175" id="r_ga28e73dbb30c38e09d4611427813e6175"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#ga28e73dbb30c38e09d4611427813e6175">counter0_mode0_disable_P35_output</a>()&#160;&#160;&#160;(bit_clr(INT_CLKO, SBIT0))</td></tr>
+<tr class="memitem:ga28e73dbb30c38e09d4611427813e6175" id="r_ga28e73dbb30c38e09d4611427813e6175"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#ga28e73dbb30c38e09d4611427813e6175">counter0_mode0_disable_P35_output</a>()&#160;&#160;&#160;(bit_clr(INT_CLKO, <a class="el" href="group__counter0__bits.html#ga4991ac4ed03000c05dfc816de6fe6e23">T0CLKO</a>))</td></tr>
 <tr class="memdesc:ga28e73dbb30c38e09d4611427813e6175"><td class="mdescLeft">&#160;</td><td class="mdescRight">disable output to P3.5  <br /></td></tr>
 <tr class="separator:ga28e73dbb30c38e09d4611427813e6175"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga022eafb39b56b648d863b4eecc89ffa4" id="r_ga022eafb39b56b648d863b4eecc89ffa4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#ga022eafb39b56b648d863b4eecc89ffa4">is_counter0_mode0_P35_output_enabled</a>()&#160;&#160;&#160;(test_if_bit_set(INT_CLKO, SBIT0))</td></tr>
+<tr class="memitem:ga022eafb39b56b648d863b4eecc89ffa4" id="r_ga022eafb39b56b648d863b4eecc89ffa4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#ga022eafb39b56b648d863b4eecc89ffa4">is_counter0_mode0_P35_output_enabled</a>()&#160;&#160;&#160;(test_if_bit_set(INT_CLKO, <a class="el" href="group__counter0__bits.html#ga4991ac4ed03000c05dfc816de6fe6e23">T0CLKO</a>))</td></tr>
 <tr class="memdesc:ga022eafb39b56b648d863b4eecc89ffa4"><td class="mdescLeft">&#160;</td><td class="mdescRight">get pin P3.5 output state to P3.5  <br /></td></tr>
 <tr class="separator:ga022eafb39b56b648d863b4eecc89ffa4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gaab9659f40d1d1fce7e1e2ebe968bf3e9" id="r_gaab9659f40d1d1fce7e1e2ebe968bf3e9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__counter0__mode0.html#gaab9659f40d1d1fce7e1e2ebe968bf3e9">counter0_mode0_open_gate</a>()&#160;&#160;&#160;(bit_clr(TMOD, SBIT3))</td></tr>

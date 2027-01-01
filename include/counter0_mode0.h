@@ -16,10 +16,9 @@
  * 
  * @author Michael Golovanov
 */
-#include <stdint.h>
-#include <stdbool.h>
-
 #include <interrupt.h>
+
+#include <counter0_reg_bits.h>
 
 /**
  * @brief T0 pin definition
@@ -36,7 +35,7 @@
 #define INT0 P32
 
 /** @name init
- *  Counter initializaion functions 
+ *  Counter initialization functions
  */
 ///@{
 /**
@@ -153,7 +152,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode0
  */
-#define counter0_mode0_enable_P35_output()   (bit_set(INT_CLKO, SBIT0))
+#define counter0_mode0_enable_P35_output()   (bit_set(INT_CLKO, T0CLKO))
 
 /**
  * @brief disable output to P3.5
@@ -163,7 +162,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode0
  */
-#define counter0_mode0_disable_P35_output()   (bit_clr(INT_CLKO, SBIT0))
+#define counter0_mode0_disable_P35_output()   (bit_clr(INT_CLKO, T0CLKO))
 
 /**
  * @brief get pin P3.5 output state to P3.5
@@ -172,7 +171,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode0
  */
-#define is_counter0_mode0_P35_output_enabled()   (test_if_bit_set(INT_CLKO, SBIT0))
+#define is_counter0_mode0_P35_output_enabled()   (test_if_bit_set(INT_CLKO, T0CLKO))
 
 /**
  * @brief Open counter0 gate.

@@ -12,5 +12,6 @@ var searchData=
   ['counter0_20mode1_9',['Counter0 Mode1',['../group__counter0__mode1.html',1,'']]],
   ['counter0_20mode2_10',['Counter0 Mode2',['../group__counter0__mode2.html',1,'']]],
   ['counter0_20mode3_11',['Counter0 Mode3',['../group__counter0__mode3.html',1,'']]],
-  ['counter2_20mode0_12',['Counter2 Mode0',['../group__counter2__mode0.html',1,'']]]
+  ['counter0_20register_20bit_20definitions_12',['Counter0 register bit definitions',['../group__counter0__bits.html',1,'']]],
+  ['counter2_20mode0_13',['Counter2 Mode0',['../group__counter2__mode0.html',1,'']]]
 ];
