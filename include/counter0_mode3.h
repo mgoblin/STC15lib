@@ -32,7 +32,7 @@
 #define INT0 P32
 
 /** @name init
- *  Counter initializaion functions 
+ *  Counter initialization functions
  */
 ///@{
 /**
