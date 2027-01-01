@@ -22,6 +22,8 @@
 
 #include <interrupt.h>
 
+#include <counter0_reg_bits.h>
+
 /**
  * @brief T0 pin definition
  * 
@@ -167,7 +169,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode2
  */
-#define counter0_mode2_enable_P35_output()   (bit_set(INT_CLKO, SBIT0))
+#define counter0_mode2_enable_P35_output()   (bit_set(INT_CLKO, T0CLKO))
 
 /**
  * @brief disable output to P3.5
@@ -177,7 +179,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode2
  */
-#define counter0_mode2_disable_P35_output()   (bit_clr(INT_CLKO, SBIT0))
+#define counter0_mode2_disable_P35_output()   (bit_clr(INT_CLKO, T0CLKO))
 
 /**
  * @brief get pin P3.5 output state to P3.5
@@ -186,7 +188,7 @@ do {                                            \
  * 
  * @ingroup counter0_mode2
  */
-#define is_counter0_mode2_P35_output_enabled()   (test_if_bit_set(INT_CLKO, SBIT0))
+#define is_counter0_mode2_P35_output_enabled()   (test_if_bit_set(INT_CLKO, T0CLKO))
 
 /**
  * @brief Open counter0 gate.
