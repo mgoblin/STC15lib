@@ -45,11 +45,12 @@ typedef enum
 #define S1ST2_BIT_MASK (1 << S1ST2_BIT)
 
 /**
- * @brief AUXR register S1ST2
+ * @brief AUXR register S1ST2 bit
  *
+ * @details
  * The control bit that UART1 select Timer 2 as its baud-rate generator.
- *  0 : Select Timer 1 as the baud-rate generator of UART1
- *  1 : Select Timer 2 as the baud-rate generator of UART1. Timer 1 is released to use in other functions.
+ *  * 0 : Select Timer 1 as the baud-rate generator of UART1
+ *  * 1 : Select Timer 2 as the baud-rate generator of UART1. Timer 1 is released to use in other functions.
  *
  * @ingroup uart1_shared
  */
